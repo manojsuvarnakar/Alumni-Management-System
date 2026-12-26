@@ -8,7 +8,7 @@
 #include <exception>
 using namespace std;
 
-// Removes spaces from the start and end
+
 string trim(const string& s) {
     size_t a = s.find_first_not_of(" \t\r");
     if (a == string::npos)
@@ -17,7 +17,6 @@ string trim(const string& s) {
     return s.substr(a, b - a + 1);
 }
 
-// Used so that "cse" and "CSE" are treated as the same
 string upper(string s) {
     for (char& ch : s)
         ch = toupper(static_cast<unsigned char>(ch));
@@ -257,7 +256,7 @@ int num(const string& p) {
             return n;
     }
     catch (const exception&) {
-        // not a number, or too large
+        
     }
 
     throw AlumniException("Enter a valid number.");
@@ -324,7 +323,7 @@ void managerMenu(AlumniDB& db) {
 int main() {
     AlumniDB db;
 
-    Manager mgr("admin", "admin123");
+    Manager mgr("manoj", "manoj123");
 
     while (true) {
         try {
